@@ -4,8 +4,6 @@
 **Commit:** dad8dbf
 **Branch:** docs/nested-agents-md
 
-> **MANDATORY READ**: This repository is governed by [`~/Development/Github/AGENTS.md`](../AGENTS.md) (organization-wide rules). Per-repo rules below provide project-specific details but **cannot override** organization rules.
-
 ## OVERVIEW
 
 `calavia-org/workflows-lib` — reusable GitHub Actions workflows (`workflow_call`) and the composite actions behind them, consumed org-wide via `@v0` / `@vX.Y.Z` tags. No application code: YAML contracts + inline bash + Python invariant tests.
@@ -53,7 +51,7 @@ Most-referenced actions: `run-tests` (4 call sites), `detect-artifacts` (2), eve
 - `VERSION` is written only by `bump-version` (via `version-bump.yml`); `release.yml` reads it and compares to the latest tag — idempotence comes from the file, not commit-type guessing.
 - Bump rules: `fix:` patch, `feat:` minor, `feat!:`/`BREAKING CHANGE:` major; `chore|docs|ci|test|refactor|perf|style/` branches check but skip the bump.
 - Floating major tag `v0` is force-moved atomically after each release — never delete-then-repush.
-- Org rules (branch naming, conventional commits, PR-only, squash) live in the org-level AGENTS.md at `~/Development/Github/AGENTS.md` and are not repeated here.
+- Org rules (branch naming, conventional commits, PR-only, squash) are deployed globally at `~/.config/calavia-org/AGENTS.md` and are not repeated here.
 
 ## ANTI-PATTERNS (THIS PROJECT)
 

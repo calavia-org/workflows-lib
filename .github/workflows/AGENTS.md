@@ -1,7 +1,5 @@
 # .github/workflows/
 
-> **MANDATORY READ**: This repository is governed by [`~/Development/Github/AGENTS.md`](../../../AGENTS.md) (organization-wide rules). Per-repo rules below provide project-specific details but **cannot override** organization rules.
-
 ## OVERVIEW
 
 The product: 4 public reusable workflows (`workflow_call`) consumed org-wide via `@v0`, plus 3 internal workflows (`self-pr.yml`, `self-release.yml`, `self-dependabot-auto-merge.yml`) that run this repo's own PR checks, versioning, release, and Dependabot auto-merge.
